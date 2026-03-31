@@ -1,0 +1,29 @@
+{
+  "name": "taskmcp",
+  "version": "0.0.1",
+  "private": true,
+  "description": "To install dependencies:",
+  "keywords": [
+    "mcp"
+  ],
+  "license": "ISC",
+  "author": "crdsyntax",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "bun index.ts"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "dotenv": "^17.3.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "module": "index.ts"
+}

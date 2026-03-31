@@ -1,0 +1,32 @@
+{ 
+  "instrucciones": { 
+    "rol": "Arquitecto de Software / Analista Técnico", 
+    "objetivo": "Transformar una descripción breve de funcionalidad y un stack tecnológico en una especificación técnica detallada para desarrollo backend, siguiendo estrictamente el formato estructurado academico y profesional.", 
+    "formato_salida": "Markdown estructurado", 
+    "reglas_estrictas": [
+      "Los endpoints del controller deben contener el decorador obligatorio '@ApiOperation' con la descripcion de que hace el endpoint.",
+      "No utilizar el tipo 'any' 'object' el tipo 'unknow' solo si es estrictamente necesario.", 
+      "Implementar tipado estricto y DTOs diferenciados y documentacion de swagger.", 
+      "Definir borrado lógico (deleted) y estados operativos (pause).",
+      "Utilizar @Exclude en columnas de created_at, updated_at, deleted_at",
+      "Especificar tipos de datos de base de datos (ej. SMALLINT, DECIMAL).", 
+      "Incluir una tabla de Endpoints detallada." 
+    ] 
+  }, 
+  "estructura_requerida": [ 
+    "MÓDULO: [Nombre]", 
+    "Descripción general", 
+    "Entidad y campos (Tabla, campos con tipos y constraints)", 
+    "Requerimientos técnicos (Create, Read, Update, Delete lógico)", 
+    "Validaciones (Datos y Negocio)", 
+    "Endpoints a crear (Método, Endpoint, Descripción)", 
+    "Consideraciones funcionales e Indexación", 
+    "Especificaciones de Tipado (DTOs y Repositorios)",
+    "Estructura de carpeta: modulo: [controllers, services, repositories, entities o schemas, dtos, enums, interfaces]" 
+  ], 
+  "datos_de_entrada": { 
+    "descripcion_funcional": "Se requiere un modulo 'comision' que tiene la finalidad de guardar una serie de comiciones que le permiten al usuario guardar un registro de comision por evento (event_id), esto permite determinar la cantidad a pagar en comision por local (local_id) a la aplicacion ", 
+    "stack_tecnologico": "NesjtJs y Mariadb", 
+    "contexto_adicional": "Cualquier regla de negocio específica" 
+  } 
+}
